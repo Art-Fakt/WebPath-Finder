@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="header">
+    <h2>Hacky-Wacky</h2>
+    <div class="signature">By 4rt3f4kt</div>
+  </div>
+  
+  <div class="section">
+    <h3>📁 Path Enumeration</h3>
+    <button id="get-paths" class="btn-primary">List all paths</button>
+    <button id="get-nextjs-pages" class="btn-primary">List paths (Next.js)</button>
+    <button id="get-paths-wayback" class="btn-primary">Get paths from Wayback</button>
+    <button id="get-deep-scan" class="btn-primary">Deep Scan (Wayback + JS)</button>
+  </div>
+
+  <div class="section">
+    <h3>🌐 Resource Enumeration</h3>
+    <button id="get-external-links" class="btn-secondary">Extract External Links</button>
+    <button id="get-api-endpoints" class="btn-secondary">Find API Endpoints</button>
+    <button id="get-all-params" class="btn-secondary">List All Query Parameters</button>
+    <button id="get-event-listeners" class="btn-secondary">Event Listeners Map</button>
+  </div>
+
+  <div class="section">
+    <h3>📦 File Discovery</h3>
+    <button id="get-build-files" class="btn-warning">Detect Build Files</button>
+    <button id="get-backup-files" class="btn-warning">Find Backup/Old Files - ⚠️ <span class="bruteforce">BRUTEFORCE</span></button>
+  </div>
+
+  <div class="section">
+    <h3>🔍 Technology Detection</h3>
+    <div class="toggle-container">
+      <label class="toggle-label">
+        <input type="checkbox" id="auto-detect-toggle">
+        <span class="toggle-slider"></span>
+        <span class="toggle-text">Auto-detect technologies</span>
+      </label>
+    </div>
+    <button id="detect-now" class="btn-primary">Detect Now</button>
+    <div id="detection-status" class="status-message"></div>
+  </div>
+</body>
+<script src="popup.js"></script>
+</html>
+
