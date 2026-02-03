@@ -54,10 +54,6 @@ Advanced web enumeration browser extension for security researchers and penetrat
 - `<all_urls>` - Enumerate any website
 - `clipboardWrite` - Copy results (legacy feature)
 
-## License
-
-MIT License - Feel free to use and modify
-
 ---
 
 **Disclaimer**: This tool is for authorized security testing only. Always get permission before testing websites you don't own.
